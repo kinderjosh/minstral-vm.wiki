@@ -1,1 +1,1 @@
-- [Table of Contents]()
+- [Table of Contents](https://github.com/kinderjosh/mono-vm/wiki/Table-of-Contents)
