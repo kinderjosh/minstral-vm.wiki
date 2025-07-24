@@ -1,1 +1,2 @@
 - [Table of Contents](https://github.com/kinderjosh/mono-vm/wiki/Table-of-Contents)
+- [Technical Details](https://github.com/kinderjosh/mono-vm/wiki/Technical-Details)
