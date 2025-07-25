@@ -59,9 +59,9 @@ The control transfer instructions provide branching, conditional branching and l
 | BRP | Branch if the accumulator is positive or 0. |
 | BRN | Branch if the accumulator is negative. |
 
-## I/0
+## I/O
 
-The I/0 instructions provide operations for printing and receiving input to and from the console.
+The I/O instructions provide operations for printing and receiving input to and from the console.
 
 | Instruction | Description |
 | --- | --- |
