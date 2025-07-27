@@ -1,10 +1,6 @@
 # Table of Contents
 
 - [Table of Contents](https://github.com/kinderjosh/mono-vm/wiki/Table-of-Contents)
-- [Technical Details](https://github.com/kinderjosh/mono-vm/wiki/Technical-Details)
-    - [Emulation](https://github.com/kinderjosh/mono-vm/wiki/Technical-Details#emulation)
-    - [Memory](https://github.com/kinderjosh/mono-vm/wiki/Technical-Details#memory)
-    - [Registers](https://github.com/kinderjosh/mono-vm/wiki/Technical-Details#registers)
 - [Instructions](https://github.com/kinderjosh/mono-vm/wiki/Instructions)
     - [System](https://github.com/kinderjosh/mono-vm/wiki/Instructions#system)
     - [Data Transfer](https://github.com/kinderjosh/mono-vm/wiki/Instructions#data-transfer)
