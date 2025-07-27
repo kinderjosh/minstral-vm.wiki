@@ -3,6 +3,7 @@
 Section header directives are used to denote the start of a section.
 
 | Header | Description |
+| --- | --- |
 | TEXT | Text section. |
 | DATA | Data section. |
 
