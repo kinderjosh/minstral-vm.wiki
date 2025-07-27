@@ -14,6 +14,7 @@ The data transfer instructions move data between memory and registers.
 | --- | --- |
 | LDA | Load from memory. |
 | STA | Store into memory. |
+| DAT | Define a data label. |
 
 ## Arithmetic
 
@@ -27,6 +28,7 @@ The arithmetic instructions perform signed 64-bit integer computations.
 | DIV | Integer divide. |
 | MOD | Integer modulo. |
 | NEG | Integer negate. |
+| CMP | Integer comparison. |
 
 ## Logical
 
@@ -58,6 +60,14 @@ The control transfer instructions provide branching, conditional branching and l
 | BRZ | Branch if the accumulator is 0. |
 | BRP | Branch if the accumulator is positive or 0. |
 | BRN | Branch if the accumulator is negative. |
+| BEQ | Branch if equal. |
+| BNE | Branch if not equal. |
+| BLT | Branch if less than. |
+| BLE | Branch if less than or equal. |
+| BGT | Branch if greater than. |
+| BGE | Branch if greater than or equal. |
+| CSR | Call subroutine. |
+| DSR | Define a subroutine. |
 
 ## I/O
 
