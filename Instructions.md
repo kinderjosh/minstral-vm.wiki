@@ -58,7 +58,7 @@ The control transfer instructions provide branching, conditional branching and l
 
 | Instruction | Description |
 | --- | --- |
-| BRA | Branch always. |
+| JMP | Jump unconditionally. |
 | BRZ | Branch if the accumulator is 0. |
 | BRP | Branch if the accumulator is positive or 0. |
 | BRN | Branch if the accumulator is negative. |
