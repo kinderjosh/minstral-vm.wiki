@@ -14,7 +14,7 @@ The data transfer instructions move data between memory and registers.
 | --- | --- |
 | LDA | Load from memory. |
 | STA | Store into memory. |
-| DAT | Define a data label. |
+| DAT | Define data label. |
 
 ## Arithmetic
 
@@ -69,7 +69,7 @@ The control transfer instructions provide branching, conditional branching and l
 | BGT | Branch if greater than. |
 | BGE | Branch if greater than or equal. |
 | CSR | Call subroutine. |
-| DSR | Define a subroutine. |
+| DSR | Define subroutine. |
 
 ## I/O
 
