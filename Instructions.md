@@ -29,6 +29,8 @@ The arithmetic instructions perform signed 64-bit integer computations.
 | MOD | Integer modulo. |
 | NEG | Integer negate. |
 | CMP | Integer comparison. |
+| INC | Integer increment. |
+| DEC | Integer decrement. |
 
 ## Logical
 
