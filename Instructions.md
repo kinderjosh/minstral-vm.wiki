@@ -24,6 +24,13 @@ The data transfer instructions move data between memory and registers.
 | LDA | Load from memory. |
 | STA | Store into memory. |
 | DAT | Define data label. |
+| REF | Load a pointer. |
+| LDD | Load and dereference. |
+| STD | Dereference and store. |
+| PUSH | Push onto stack. |
+| POP | Pop from stack. |
+| DRP | Pop and discard. |
+| SWP | Swap the accumulator with the top stack value. |
 
 ## Arithmetic
 
@@ -79,6 +86,22 @@ The control transfer instructions provide branching, conditional branching and l
 | BGE | Branch if greater than or equal. |
 | CSR | Call subroutine. |
 | DSR | Define subroutine. |
+
+## Status
+
+The status instructions set the accumulator according to the status flags.
+
+| Instruction | Description |
+| --- | --- |
+| SEZ | Set if zero. |
+| SEP | Set if positive or zero. |
+| SEN | Set if negative. |
+| SEQ | Set if equal. |
+| SNE | Set if not equal. |
+| SLT | Set if less than. |
+| SLE | Set if less than or equal. |
+| SGT | Set if greater than. |
+| SGE | Set if greater than or equal. |
 
 ## I/O
 
