@@ -30,7 +30,7 @@ The data transfer instructions move data between memory and registers.
 | PUSH | Push onto stack. |
 | POP | Pop from stack. |
 | DRP | Pop and discard. |
-| SWP | Swap the accumulator with the top stack value. |
+| SWP | Swap with the accumulator. |
 
 ## Arithmetic
 
