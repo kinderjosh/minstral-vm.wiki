@@ -31,6 +31,7 @@ The data transfer instructions move data between memory and registers.
 | POP | Pop from stack. |
 | DRP | Pop and discard. |
 | SWP | Swap with the accumulator. |
+| RES | Reserve data. |
 
 ## Arithmetic
 
@@ -109,10 +110,12 @@ The I/O instructions provide operations for printing and receiving input to and 
 
 | Instruction | Description |
 | --- | --- |
-| PRC | Print character. |
-| PRI | Print integer. |
-| RDC | Read character. |
-| RDI | Read integer. |
+| OPC | Output character. |
+| OPI | Output integer. |
+| OPS | Output string. |
+| IPC | Input character. |
+| IPI | Input integer. |
+| IPS | Input string. |
 
 ## Miscellaneous
 
